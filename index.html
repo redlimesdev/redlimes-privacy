@@ -3,151 +3,257 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SocialsCap Privacy Policy</title>
+<title>SocialsCap — Privacy Policy</title>
 <style>
+  :root {
+    --navy:  #20568F;
+    --gold:  #F5B800;
+    --bg:    #F5F3EE;
+    --card:  #FFFFFF;
+    --text:  #1A1A2E;
+    --muted: #6B6B80;
+    --rule:  #D8D6E0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    max-width: 720px;
-    margin: 2rem auto;
-    padding: 0 1rem;
-    line-height: 1.6;
-    color: #222;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 2rem 1rem 4rem;
   }
-  h1 { border-bottom: 2px solid #CC1111; padding-bottom: 0.3em; }
-  h2 { margin-top: 2em; }
-  .updated { color: #666; font-style: italic; }
-  .highlight {
-    background: #f6f8fa;
-    border-left: 4px solid #CC1111;
-    padding: 0.8em 1em;
-    margin: 1em 0;
+  .wrap { max-width: 740px; margin: 0 auto; }
+  .header {
+    display: flex; align-items: center; gap: 16px;
+    margin-bottom: 2rem; padding-bottom: 1.5rem;
+    border-bottom: 3px solid var(--navy);
   }
+  .icon {
+    width: 56px; height: 56px; background: var(--navy);
+    border-radius: 14px; display: flex; align-items: center;
+    justify-content: center; flex-shrink: 0;
+  }
+  .header-text h1 { font-size: 1.6rem; color: var(--navy); font-weight: 800; letter-spacing: -0.02em; }
+  .header-text p { color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
+  .summary {
+    background: var(--navy); color: #fff;
+    border-radius: 14px; padding: 1.25rem 1.5rem;
+    margin-bottom: 2rem; font-size: 0.95rem; line-height: 1.6;
+  }
+  .summary strong { color: var(--gold); display: block; font-size: 1rem; margin-bottom: 0.4rem; }
+  .card {
+    background: var(--card); border-radius: 14px;
+    padding: 1.4rem 1.5rem; margin-bottom: 1.25rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+  }
+  h2 {
+    font-weight: 700; color: var(--navy); margin-bottom: 0.75rem;
+    text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.8rem;
+  }
+  p { margin-bottom: 0.75rem; font-size: 0.95rem; }
+  p:last-child { margin-bottom: 0; }
+  ul { padding-left: 1.2rem; font-size: 0.95rem; }
+  ul li { margin-bottom: 0.5rem; }
+  ul li:last-child { margin-bottom: 0; }
+  .perm-list { list-style: none; padding: 0; }
+  .perm-list li {
+    display: flex; gap: 12px; padding: 0.75rem 0;
+    border-bottom: 1px solid var(--rule); font-size: 0.95rem; margin: 0;
+  }
+  .perm-list li:last-child { border-bottom: none; padding-bottom: 0; }
+  .perm-list li:first-child { padding-top: 0; }
+  .perm-icon { font-size: 1.1rem; width: 28px; flex-shrink: 0; padding-top: 1px; }
+  .perm-name { font-weight: 600; display: block; margin-bottom: 2px; }
+  .perm-desc { color: var(--muted); font-size: 0.88rem; }
+  .no-list {
+    list-style: none; padding: 0;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem;
+  }
+  @media (max-width: 480px) { .no-list { grid-template-columns: 1fr; } }
+  .no-list li {
+    display: flex; align-items: flex-start; gap: 8px;
+    font-size: 0.9rem; margin: 0; padding: 0.4rem 0.6rem;
+    background: var(--bg); border-radius: 8px;
+  }
+  .no-list li::before { content: "✕"; color: #CC2222; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+  footer { text-align: center; color: var(--muted); font-size: 0.82rem; margin-top: 2.5rem; }
+  footer a { color: var(--navy); text-decoration: none; }
+  code { font-size: 0.88em; background: #eee; padding: 1px 4px; border-radius: 4px; }
 </style>
 </head>
 <body>
+<div class="wrap">
 
-<h1>SocialsCap Privacy Policy</h1>
-<p class="updated">Last updated: 20 April 2026</p>
+  <div class="header">
+    <div class="icon">
+      <svg viewBox="0 0 54 60" fill="none" xmlns="http://www.w3.org/2000/svg" width="36" height="36">
+        <path d="M27 2 L50 11 L50 30 C50 42 40 52 27 56 C14 52 4 42 4 30 L4 11 Z" fill="#F5B800"/>
+        <path d="M20 30 L20 24 A7 7 0 0 1 34 24 L34 30 L31 30 L31 24 A4 4 0 0 0 23 24 L23 30 Z" fill="#20568F"/>
+        <rect x="17" y="28" width="20" height="16" rx="2.5" fill="#20568F"/>
+        <text x="27" y="41" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="8.5" font-weight="900" fill="#F5B800">SC</text>
+      </svg>
+    </div>
+    <div class="header-text">
+      <h1>SocialsCap</h1>
+      <p>Privacy Policy &nbsp;·&nbsp; Last updated: 24 April 2026</p>
+    </div>
+  </div>
 
-<div class="highlight">
-  <strong>Short version:</strong> SocialsCap does not collect, transmit, or share
-  any personal data. Everything the app tracks — app usage times, PINs, limits,
-  and settings — stays on your device. There are no servers, no analytics,
-  and no advertising.
+  <div class="summary">
+    <strong>The short version</strong>
+    SocialsCap does not collect, transmit, or share any personal data. Everything
+    the app tracks — app usage times, daily limits, bedtime schedules, and your
+    PIN — stays on your device. There are no servers, no analytics, no advertising,
+    and no accounts.
+  </div>
+
+  <div class="card">
+    <h2>Who we are</h2>
+    <p>SocialsCap is an Android parental-control application developed and maintained
+    by an independent developer based in the Netherlands. This policy applies to the
+    SocialsCap app distributed via the Google Play Store
+    (package <code>com.socialscap.app</code>).</p>
+  </div>
+
+  <div class="card">
+    <h2>What data SocialsCap reads</h2>
+    <p>SocialsCap reads the following information from your device in order to do its
+    job. None of it is ever transmitted anywhere.</p>
+    <ul>
+      <li><strong>App usage times.</strong> How long each monitored app has been in the
+      foreground today, read from Android's own usage statistics via the Usage Access
+      permission. Processed locally and never stored beyond the current day.</li>
+      <li><strong>List of installed apps.</strong> Which social apps from SocialsCap's
+      supported list are installed on the device, and any additional apps you add
+      manually. Used only to populate the monitoring list.</li>
+      <li><strong>Your settings.</strong> Your parental PIN (stored as a hash, never in
+      plain text), daily time limits, bedtime schedule, and active-days selection.
+      Stored in Android's private app storage, readable only by SocialsCap, and
+      never leaves the device.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>What SocialsCap does not do</h2>
+    <ul class="no-list">
+      <li>Collect personal data</li>
+      <li>Connect to the internet</li>
+      <li>Use analytics or tracking SDKs</li>
+      <li>Display advertisements</li>
+      <li>Share data with third parties</li>
+      <li>Require an account or sign-in</li>
+      <li>Read messages, posts, or media</li>
+      <li>Access contacts or location</li>
+      <li>Access camera or microphone</li>
+      <li>Access photos or files</li>
+      <li>Track your child's location</li>
+      <li>Store data in the cloud</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Permissions requested and why</h2>
+    <ul class="perm-list">
+      <li>
+        <span class="perm-icon">📊</span>
+        <span>
+          <span class="perm-name">Usage Access</span>
+          <span class="perm-desc">Measures how long each monitored app has been used today so
+          limits can be enforced. Reads Android's own usage statistics — no app content is accessed.</span>
+        </span>
+      </li>
+      <li>
+        <span class="perm-icon">🪟</span>
+        <span>
+          <span class="perm-name">Display over other apps</span>
+          <span class="perm-desc">Shows the block screen and 3-minute warning on top of the app
+          being limited when its daily limit is reached.</span>
+        </span>
+      </li>
+      <li>
+        <span class="perm-icon">♿</span>
+        <span>
+          <span class="perm-name">Accessibility Service</span>
+          <span class="perm-desc">Detects which app is currently in the foreground so blocking
+          is instant. SocialsCap only reads the foreground app name — it never reads app content,
+          keystrokes, form inputs, or any other data.</span>
+        </span>
+      </li>
+      <li>
+        <span class="perm-icon">🛡️</span>
+        <span>
+          <span class="perm-name">Device Administrator</span>
+          <span class="perm-desc">Prevents the app from being uninstalled without entering the
+          parental PIN, so children cannot bypass limits by removing the app.</span>
+        </span>
+      </li>
+      <li>
+        <span class="perm-icon">🔋</span>
+        <span>
+          <span class="perm-name">Ignore Battery Optimisations</span>
+          <span class="perm-desc">Ensures time limits and bedtime blocking continue to be enforced
+          even when the screen is off or the device is in Doze mode.</span>
+        </span>
+      </li>
+      <li>
+        <span class="perm-icon">📱</span>
+        <span>
+          <span class="perm-name">Query all packages</span>
+          <span class="perm-desc">Allows the "Add App" picker to list all apps installed on the
+          device so the parent can choose additional apps to monitor beyond the presets.</span>
+        </span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Children's privacy</h2>
+    <p>SocialsCap is designed to be installed and configured by a parent or guardian on a child's
+    device. The app is targeted at adults (parents) and is not directed at children. SocialsCap
+    does not knowingly collect any data from anyone — child or adult — because it collects no
+    data at all.</p>
+    <p>No information about the child's device usage, identity, or behaviour is processed by the
+    developer or any third party. Everything stays on the device.</p>
+  </div>
+
+  <div class="card">
+    <h2>Data retention and deletion</h2>
+    <p>All SocialsCap data is stored in Android's private app storage on the device itself.
+    Uninstalling SocialsCap removes all stored data permanently. There is no server-side data
+    to request deletion of, because no data ever leaves the device.</p>
+    <p>Daily usage counters reset automatically at the time configured by the parent (default:
+    midnight). No historical usage data is retained beyond the current day.</p>
+  </div>
+
+  <div class="card">
+    <h2>Third parties</h2>
+    <p>SocialsCap does not share any data with third parties. The app contains no third-party
+    SDKs, analytics libraries, advertising frameworks, or crash reporters.</p>
+    <p>The Google Play Store may collect standard installation and crash data as described in
+    Google's own privacy policy. This is handled entirely by Google and is outside the
+    developer's control.</p>
+  </div>
+
+  <div class="card">
+    <h2>Changes to this policy</h2>
+    <p>If SocialsCap's data practices ever change, this page will be updated and the
+    "Last updated" date at the top revised. Because the app operates entirely on-device
+    with no data collection, material changes are not anticipated.</p>
+  </div>
+
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Questions about this privacy policy can be directed to the developer via the support
+    email address listed on the
+    <a href="https://play.google.com/store/apps/details?id=com.socialscap.app" target="_blank" rel="noopener">
+    SocialsCap Play Store page</a>.</p>
+  </div>
+
+  <footer>
+    <p>SocialsCap &nbsp;·&nbsp; <code>com.socialscap.app</code> &nbsp;·&nbsp;
+    <a href="https://redlimesdev.github.io/socialscap-privacy/">redlimesdev.github.io/socialscap-privacy</a></p>
+  </footer>
+
 </div>
-
-<h2>Who we are</h2>
-<p>
-  SocialsCap is a parental-control Android application developed and maintained
-  by an independent developer. This policy applies to the SocialsCap app
-  distributed via the Google Play Store.
-</p>
-
-<h2>What data SocialsCap uses</h2>
-<p>
-  To do its job, SocialsCap reads information from your device. All of this
-  information is used only on the device itself and is never transmitted
-  anywhere.
-</p>
-<ul>
-  <li>
-    <strong>App usage times.</strong> SocialsCap reads how long each monitored
-    app has been in the foreground, using Android's built-in Usage Access
-    permission. This is required to enforce daily time limits. The data is
-    read from Android's own statistics and processed locally.
-  </li>
-  <li>
-    <strong>List of installed apps.</strong> SocialsCap checks which apps from
-    its list of supported social apps are installed, and (optionally) lets
-    you pick additional apps to monitor. This information stays on the device.
-  </li>
-  <li>
-    <strong>Your settings.</strong> Your parental PIN (stored in a hashed
-    form), daily limits, bedtime schedule, and monitored-app list are saved
-    in Android's private app storage. Only SocialsCap can read these values,
-    and they never leave the device.
-  </li>
-</ul>
-
-<h2>What SocialsCap does NOT do</h2>
-<ul>
-  <li>It does not collect or transmit any personal data.</li>
-  <li>It does not use analytics, tracking SDKs, or crash-reporting services.</li>
-  <li>It does not display ads and does not share data with advertisers.</li>
-  <li>It does not read the content of any app, including messages, posts, or media.</li>
-  <li>It does not require you to create an account or sign in.</li>
-  <li>It does not access your contacts, location, camera, microphone, photos, or files.</li>
-</ul>
-
-<h2>Permissions SocialsCap requests</h2>
-<p>
-  Each permission is used for a single, specific in-app purpose:
-</p>
-<ul>
-  <li>
-    <strong>Usage Access</strong> — to measure how long each monitored app has
-    been in use today.
-  </li>
-  <li>
-    <strong>Display over other apps</strong> — to show the block screen and
-    time-up warnings on top of the app that's being limited.
-  </li>
-  <li>
-    <strong>Accessibility Service</strong> — to detect the moment a social
-    app opens, so blocking can be applied instantly. SocialsCap uses only
-    the minimum accessibility signals needed (which app is currently in the
-    foreground) and does not read app content.
-  </li>
-  <li>
-    <strong>Device Administrator</strong> — so that SocialsCap cannot be
-    uninstalled without entering the parental PIN.
-  </li>
-  <li>
-    <strong>Ignore Battery Optimisations</strong> — so that limits continue
-    to be enforced even when the screen is off.
-  </li>
-  <li>
-    <strong>Query all packages</strong> — so that the "Add App" picker can
-    list the other apps installed on the device.
-  </li>
-</ul>
-
-<h2>Children's privacy</h2>
-<p>
-  SocialsCap is intended to be installed and configured by a parent or
-  guardian on a child's device. It is not aimed at children as users and
-  does not knowingly collect any data from children. Because no data ever
-  leaves the device, no information about the device's user — child or
-  adult — is processed by us or by any third party.
-</p>
-
-<h2>Data retention and deletion</h2>
-<p>
-  All SocialsCap data lives in Android's private app storage on your device.
-  Uninstalling SocialsCap removes this data permanently. There is nothing
-  stored elsewhere to delete.
-</p>
-
-<h2>Third parties</h2>
-<p>
-  SocialsCap does not share data with any third party, because it has no data
-  to share. The Google Play Store may collect standard information about
-  installs and crashes as described in Google's own privacy policy; this is
-  outside our control and is governed by Google's terms.
-</p>
-
-<h2>Changes to this policy</h2>
-<p>
-  If SocialsCap's data practices ever change, we will update this page and
-  revise the "Last updated" date above. Because the app stays entirely
-  on-device, we do not anticipate material changes.
-</p>
-
-<h2>Contact</h2>
-<p>
-  Questions about this policy? Contact the developer through the support
-  email address listed on the SocialsCap Google Play Store page.
-</p>
-
 </body>
 </html>
